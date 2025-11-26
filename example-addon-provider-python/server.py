@@ -65,7 +65,7 @@ def addon_provisioning():
     response = {
         "id": addon_id, # Using the requested ID as the resource ID for simplicity
         "config": {
-            "EXAMPLE_ADDON_PROVIDER_PYTHON_9385_KEY": "Hello from Python"
+            "YOUR_ADDON_PROVIDER_ID_KEY": "Hello from Python"
         },
         "message": "Python Add-on Provisioned Successfully (Mock)"
     }
