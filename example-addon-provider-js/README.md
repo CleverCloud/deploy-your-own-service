@@ -40,6 +40,13 @@ npm start
 
 You can deploy this application on Clever Cloud using the CLI.
 
+0.  **Initialize the repository**:
+    ```bash
+    git init
+    git add .
+    git commit -m "Initial commit"
+    ```
+
 1.  **Login** (if not already done):
     ```bash
     clever login

@@ -81,10 +81,6 @@ the `sso_url` return the custom add-on panel displayed in the `Clever Cloud Cons
 
   **At least one plan must be done !**
 
-#### 4. **Once you have at least one plan done. Contact the [Clever Cloud team](partnership@clever-cloud.com) to activate the provider**
-
-  > currently plans must be linked to a zone manually by someone from the Clever Cloud team. It is about to change
-
 
 ## The add-on back-end
 ### the `base_url` endpoint
@@ -144,4 +140,4 @@ It demonstrates:
 - **API Backend**: Handles provisioning and deprovisioning of resources using Basic Auth.
 - **Dashboard**: Handles SSO authentication and displays a user interface using Token verification.
 
-See the [README](example-addon-provider-js/README.md) in that folder for more details.
+See the [README](example-addon-provider-js/README.md) in that folder for more details.`
