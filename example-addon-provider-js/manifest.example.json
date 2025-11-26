@@ -1,0 +1,22 @@
+{
+    "id": "your-addon-provider-id",
+    "name": "your-addon-provider-name",
+    "api": {
+        "config_vars": [
+            "YOUR_ADDON_PROVIDER_ID_KEY"
+        ],
+        "regions": [
+            "eu"
+        ],
+        "password": "your-secure-password",
+        "sso_salt": "your-secure-salt",
+        "production": {
+            "base_url": "https://your-app-domain.cleverapps.io/addon_management",
+            "sso_url": "https://your-app-domain.cleverapps.io/"
+        },
+        "test": {
+            "base_url": "https://your-app-domain.cleverapps.io/addon_management",
+            "sso_url": "https://your-app-domain.cleverapps.io/"
+        }
+    }
+}

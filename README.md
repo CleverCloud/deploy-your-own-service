@@ -81,10 +81,6 @@ the `sso_url` return the custom add-on panel displayed in the `Clever Cloud Cons
 
   **At least one plan must be done !**
 
-#### 4. **Once you have at least one plan done. Contact the [Clever Cloud team](partnership@clever-cloud.com) to activate the provider**
-
-  > currently plans must be linked to a zone manually by someone from the Clever Cloud team. It is about to change
-
 
 ## The add-on back-end
 ### the `base_url` endpoint
@@ -111,7 +107,9 @@ the `sso_url` return the custom add-on panel displayed in the `Clever Cloud Cons
 
   - **You have to check that your computed token match the provided one**
 
-### A toy example in python
+## Examples
+
+### Addon provider example in Python
 
 In the `example-addon-provider-python` folder we provide a minimal example in Python to understand how the back-end and the add-on api can work together.
 
@@ -133,3 +131,13 @@ There is three files :
   It is a really simple Clever Cloud Python client based on the Command Line Interface  ([more information on the documentation page](https://www.clever-cloud.com/doc/reference/clever-tools/getting_started/))
 
   To work, a `CLEVER_SECRET` environement variable must be set with the backend application. That allow to used the Clever Cloud CLI
+
+### Addon provider example in JavaScript
+
+In the `example-addon-provider-js` folder we provide a minimal example in Node.js/Express to understand how the back-end and the add-on api can work together.
+
+It demonstrates:
+- **API Backend**: Handles provisioning and deprovisioning of resources using Basic Auth.
+- **Dashboard**: Handles SSO authentication and displays a user interface using Token verification.
+
+See the [README](example-addon-provider-js/README.md) in that folder for more details.`
