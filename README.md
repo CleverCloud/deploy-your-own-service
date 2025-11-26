@@ -111,26 +111,15 @@ the `sso_url` return the custom add-on panel displayed in the `Clever Cloud Cons
 
 ### Addon provider example in Python
 
-In the `example-addon-provider-python` folder we provide a minimal example in Python to understand how the back-end and the add-on api can work together.
+In the `example-addon-provider-python` folder we provide a minimal example in Python (Flask) to understand how the back-end and the add-on api can work together.
 
-It is not a production ready code, but an easy to understand example.
+It demonstrates:
+- **API Backend**: Handles provisioning and deprovisioning of resources using Basic Auth.
+- **Dashboard**: Handles SSO authentication and displays a user interface using Token verification.
 
-This example manage python application as service
+It is implemented in a single file `server.py` for simplicity.
 
-There is three files :
-- `addon-dashboard.py`
-
-  It provides the [the sso url endpoint](#the-ssourl-endpoint) response using the token authentification
-
-- `backend.py`
-
-  It manages the services required by the add-on api. It responds to [`the base url endpoint`](#the-baseurl-endpoint) using the basic authentification
-
-- `clever_client.py`
-
-  It is a really simple Clever Cloud Python client based on the Command Line Interface  ([more information on the documentation page](https://www.clever-cloud.com/doc/reference/clever-tools/getting_started/))
-
-  To work, a `CLEVER_SECRET` environement variable must be set with the backend application. That allow to used the Clever Cloud CLI
+See the [README](example-addon-provider-python/README.md) in that folder for more details.
 
 ### Addon provider example in JavaScript
 
